@@ -1,6 +1,6 @@
 ### Hi, I'm Roshan 👋
 
-IT Engineer at Nagpur College of Pharmacy & Datta Meghe College of Nursing (Meghe Group of Institutions).
+
 
 - 🔧 Managing network infra, VLANs, CCTV systems & Windows Server administration for a large college campus
 - 📡 Currently pursuing CCNA certification

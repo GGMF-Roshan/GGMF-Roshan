@@ -5,7 +5,7 @@
 - 🔧 Managing network infra, VLANs, CCTV systems & Windows Server administration for a large college campus
 - 📡 Currently pursuing CCNA certification
 - 🐍 Building automation tools in Python — network scanners, Telegram bots, inventory tools
-- 💻 Side projects: [PulseNet](https://roshansultane.lovable.app) (network intelligence dashboard), Finora (AI expense tracker)
+- 💻 [Side projects](https://roshansultane.vercel.app/#projects) include PulseNet for network monitoring and Finora for tracking expenses.
 - 🏠 Self-hosting a home server (Debian + Docker) — Jellyfin, Nextcloud, Samba
 - 🌱 Interests: browser privacy, self-hosting, network security
 
